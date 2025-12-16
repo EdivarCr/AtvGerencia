@@ -1,0 +1,13 @@
+FROM node:16
+
+WORKDIR /app
+
+RUN npm install express
+
+RUN npm install cors
+
+COPY app.js .
+
+EXPOSE 3000
+
+CMD ["node", "app.js"]
